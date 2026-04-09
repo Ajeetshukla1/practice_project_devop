@@ -1,0 +1,10 @@
+services:
+  goal-manager:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: goal-manager:latest
+    container_name: goal-manager-app
+    ports:
+      - "8080:80"
+    restart: unless-stopped
